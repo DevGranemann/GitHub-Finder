@@ -21,8 +21,7 @@
 
 .search_conteiner input,
 .search_conteiner button {
-    display: flex;
-    gap: 0.6rem;
+    padding: 0.6rem;
     border-radius: 3px;
     border: none;
     color: #2b3566;
